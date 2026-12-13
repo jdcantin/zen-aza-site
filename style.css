@@ -99,3 +99,15 @@ figure.portrait figcaption { font-family: 'Jost', sans-serif; font-size: 0.72rem
 .sub-compact form{display:flex;gap:.5rem;flex-wrap:wrap}
 .sub-compact input[type=email]{flex:1;min-width:200px;padding:.45em .6em;border:1px solid #ccc;border-radius:3px}
 .sub-compact button{padding:.45em 1em;border:0;border-radius:3px;background:#444;color:#fff;cursor:pointer}
+.fulltext{margin:.8em 0}
+.fulltext summary{cursor:pointer;font-weight:600;color:var(--accent);padding:.5em 0}
+.fulltext-body{max-width:42em;padding:.5em 0 1em;line-height:1.7}
+.fulltext-body p{margin:0 0 1em}
+.fulltext-body .vnum{font-size:.8rem;color:#9a8a74;margin:1.2em 0 .2em;letter-spacing:.05em}
+.fulltext-body hr{width:70%;margin:1.5em 0;border:0;border-top:1px solid rgba(63,87,68,0.2)}
+.fulltext-body sup{font-size:.7em}
+blockquote.pull { border-left: 3px solid var(--accent); background: var(--bg-alt); padding: 18px 22px; margin: 1.8em 0; font-style: italic; }
+.photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap: 16px; margin: 0 0 1.6em; }
+figure.photo { margin: 0; }
+figure.photo img { width: 100%; height: 230px; object-fit: cover; border-radius: 2px; display: block; }
+figure.photo figcaption { font-family: 'Jost', sans-serif; font-size: 0.72rem; color: #7d7462; margin-top: 8px; text-align: center; }
