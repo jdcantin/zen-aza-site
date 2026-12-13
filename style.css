@@ -28,7 +28,7 @@ nav a:hover, nav a.active { opacity: 1; color: var(--accent); }
 main { padding: 0 0 70px; }
 
 /* full-bleed hero on home */
-.hero-wrap { position: relative; width: 100%; height: 62vh; min-height: 340px; max-height: 560px; overflow: hidden; margin-bottom: 46px; }
+.hero-wrap { position: relative; width: 100%; height: 50vh; min-height: 272px; max-height: 448px; overflow: hidden; margin-bottom: 46px; }
 .hero-wrap img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.92) brightness(0.72); }
 .hero-overlay { position: absolute; inset: 0; display: flex; align-items: flex-end; }
 .hero-overlay .wrap { padding-bottom: 42px; }
