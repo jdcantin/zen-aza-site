@@ -30,14 +30,28 @@
   <div class="content">
   
   <p>The Abbot's blog is a continuing series of essays and reflections by Richard Reishin Collins on Zen practice, poetry, literature, and life at Stone Nest Dojo in Sewanee, Tennessee. Posts range from dharma commentary to literary criticism to personal memoir, always rooted in decades of practice in the lineage of Kodo Sawaki and Taisen Deshimaru.</p>
-  <div class="info-box" id="rss-feed-placeholder">
-    <h3>Latest from the Newsletter</h3>
-    <p class="note-soft">[Placeholder &mdash; this block will list the latest posts from our newsletter feed once it is set up. Content and styling to be finalized.]</p>
-    <ul class="plain-list">
-      <li><em>Sample post title will appear here</em> &mdash; short excerpt &mdash; date</li>
-      <li><em>Sample post title will appear here</em> &mdash; short excerpt &mdash; date</li>
-    </ul>
-  </div>
+  <h3>Latest from the Newsletter</h3>
+<div id="substack-posts"><p><a href="https://richardcollins2.substack.com">Read the latest posts on Substack &rarr;</a></p></div>
+<iframe src="https://richardcollins2.substack.com/embed" width="100%" height="320" style="border:1px solid #eee;background:#fff;margin-top:1.5em;" frameborder="0" scrolling="no" title="Subscribe on Substack"></iframe>
+<script>
+fetch("https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent("https://richardcollins2.substack.com/feed"))
+.then(r=>r.json()).then(d=>{
+  if(!d.items||!d.items.length)return;
+  const box=document.getElementById("substack-posts");
+  box.innerHTML="";
+  d.items.forEach(it=>{
+    const div=document.createElement("div");div.className="info-box";
+    const h=document.createElement("h3");const a=document.createElement("a");
+    a.href=it.link;a.textContent=it.title;h.appendChild(a);
+    const dt=document.createElement("p");dt.className="note-soft";
+    dt.textContent=new Date(it.pubDate.replace(" ","T")+"Z").toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"});
+    const p=document.createElement("p");
+    p.textContent=(it.description||"").replace(/<[^>]*>/g,"").slice(0,300);
+    const m=document.createElement("a");m.href=it.link;m.innerHTML="Read on Substack &rarr;";
+    div.append(h,dt,p,m);box.appendChild(div);
+  });
+}).catch(()=>{});
+</script>
   <hr class="divider">
   <h2>The Stink of Zen and the Return to Nature</h2>
   <p>Perhaps the most persistent theme in Collins's essays is the tension between institutional religion and direct experience. In &ldquo;Stink of Zen, Poison Dragons&rdquo; (a blog post), he distinguishes between the fragrance-accumulating temple and the source one finds in nature. True practice requires periodically leaving the temple to return to one's own nature: &ldquo;Zazen does not need a formal ritual space but only a space at the source of one's own nature.&rdquo;</p>
