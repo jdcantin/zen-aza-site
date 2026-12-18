@@ -111,3 +111,9 @@ blockquote.pull { border-left: 3px solid var(--accent); background: var(--bg-alt
 figure.photo { margin: 0; }
 figure.photo img { width: 100%; height: 230px; object-fit: cover; border-radius: 2px; display: block; }
 figure.photo figcaption { font-family: 'Jost', sans-serif; font-size: 0.72rem; color: #7d7462; margin-top: 8px; text-align: center; }
+
+/* Sister-site strip */
+.sister-strip{background:#1f1f1f;color:#ddd;font-size:.8rem;text-align:center;padding:.4rem .5rem;letter-spacing:.04em}
+.sister-strip a{color:#ddd;text-decoration:none;margin:0 .9rem}
+.sister-strip a:hover{text-decoration:underline}
+.sister-strip a.here{color:#fff;font-weight:700}
